@@ -1,3 +1,6 @@
+@use './functions' as *;
+@use './variables' as *;
+
 a {
   color: adjust-light($color-blue, -0.2);
   cursor: pointer;

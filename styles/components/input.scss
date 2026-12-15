@@ -1,3 +1,7 @@
+@use './functions' as *;
+@use './mixins' as *;
+@use './variables' as *;
+
 // input::-webkit-outer-spin-button,
 // input::-webkit-inner-spin-button {
 //   -webkit-appearance: none !important;
@@ -18,68 +22,56 @@ input[type='number'] {
 }
 
 input[type='checkbox'] {
+  appearance: none;
+  -webkit-appearance: none;
   position: relative;
-  width: 0em;
-  height: 1em;
-  margin: 0 0.5em;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  margin: 0 4px;
+  border: 1px solid $color-border;
+  background: $color-white;
   cursor: pointer;
+  box-sizing: border-box;
+  transition: border ease 0.4s;
 
-  &::before,
   &::after {
     content: '';
     position: absolute;
     top: 50%;
-    left: -0.5em;
-  }
-
-  &::before {
-    width: 12px;
-    height: 12px;
-    border: 1px solid $color-border;
-    background: $color-white;
-    transform: translateY(-50%);
-    transition: border ease 0.4s;
-  }
-
-  &::after {
-    width: 2px;
-    height: 5px;
-    border: 2px solid $color-blue;
-    border-color: transparent;
-    transform: translate(4px, calc(-50% - 1px)) rotate(45deg);
+    left: 50%;
+    width: 4px;
+    height: 8px;
+    border-right: 2px solid transparent;
+    border-bottom: 2px solid transparent;
+    transform: translate(-50%, -60%) rotate(45deg);
   }
 
   &:hover {
-    &::before {
-      border: 1px solid $color-blue;
-    }
+    border-color: $color-blue;
   }
 
   &:checked {
-    &::before {
-      border: 1px solid $color-blue;
-    }
+    border-color: $color-blue;
 
     &::after {
-      border-color: transparent $color-blue $color-blue transparent;
+      border-color: $color-blue;
     }
   }
 
   &:disabled {
-    &::before {
-      border: 1px solid $color-border;
-      background: adjust-light($color-bg, -0.01);
-    }
+    border-color: $color-border;
+    background: adjust-light($color-bg, -0.01);
+    cursor: not-allowed;
 
     &:hover {
-      cursor: not-allowed;
+      border-color: $color-border;
     }
   }
 
   &:disabled:checked {
     &::after {
-      $border-color: adjust-light($color-border, -0.2);
-      border-color: transparent $border-color $border-color transparent;
+      border-color: adjust-light($color-border, -20);
     }
   }
 }

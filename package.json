@@ -4,29 +4,31 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "dependencies": {
-    "@0x-jerry/utils": "^2.0.2",
-    "@vueuse/core": "^10.7.1",
+    "@0x-jerry/utils": "^6.6.0",
+    "@vueuse/core": "^15.1.0",
     "normalize.css": "^8.0.1",
-    "vue": "^3.4.5",
-    "vue-router": "^4.2.5"
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
-    "@iconify/json": "^2.2.165",
-    "@types/node": "^20.10.6",
-    "@vitejs/plugin-vue": "^5.0.2",
-    "less": "^4.2.0",
-    "sass": "^1.69.7",
-    "typescript": "^5.3.3",
-    "unocss": "0.58.3",
-    "unplugin-auto-import": "^0.17.3",
-    "unplugin-icons": "^0.18.1",
-    "unplugin-vue-components": "^0.26.0",
-    "vite": "^5.0.11",
-    "vite-plugin-inspect": "^0.8.1",
-    "vite-plugin-pages": "^0.32.0",
-    "vitest": "^1.1.3"
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "less": "^4.9.1",
+    "oxfmt": "^0.83.0",
+    "sass": "^1.109.0",
+    "typescript": "^7.0.2",
+    "unocss": "66.14.0",
+    "unplugin-auto-import": "^21.1.0",
+    "unplugin-icons": "^24.0.1",
+    "unplugin-vue-components": "^32.1.0",
+    "vite": "^8.4.3",
+    "vite-plugin-inspect": "^12.1.0",
+    "vite-plugin-pages": "^0.33.3",
+    "vitest": "^5.1.2"
   }
 }

@@ -1,14 +1,14 @@
-// ----------- common
-@import './functions';
-@import './mixins';
-
 // ----------- variables
-@import './variables';
+@forward './variables';
+
+// ----------- common
+@forward './functions';
+@forward './mixins';
 
 // ----------- components
-@import './a';
-@import './button';
-@import './input';
-@import './scrollbar';
-@import './select';
-@import './textarea';
+@use './a';
+@use './button';
+@use './input';
+@use './scrollbar';
+@use './select';
+@use './textarea';

@@ -2,12 +2,7 @@
 
 <template>
   <div>
-    <h1 class="text-center">UI Kit Example</h1>
-    <p class="text-center">
-      Examples:
-      <a href="index.html">home</a>
-    </p>
-    <div class="container container-box flex justify-evenly">
+    <div class="container-box flex justify-evenly">
       <div class="container-list center left" style="width: 180px">
         <span class="list-tools">
           <button class="list-tool list-add" title="add"></button>
@@ -44,10 +39,7 @@
             </div>
             <div class="col">
               <p>textarea</p>
-              <textarea name="" id="" cols="30" rows="10">
-font test => == !=
-        </textarea
-              >
+              <textarea name="" id="" cols="30" rows="10">font test => == !=</textarea>
             </div>
             <div class="row">
               <label for="">disabled</label>
@@ -66,7 +58,7 @@ font test => == !=
               <label class="checkbox" for="checkbox2">checkbox disabled</label>
             </div>
             <div class="row">
-              <input type="button" value="submit" autofocus />
+              <input type="button" value="submit" />
               <button>button</button>
               <button disabled>disabled</button>
             </div>

@@ -1,2 +1,2 @@
-@import './fonts.scss';
-@import './components/index.scss';
+@use './fonts';
+@forward './components/index';
