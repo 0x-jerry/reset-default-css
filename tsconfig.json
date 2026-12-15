@@ -14,12 +14,7 @@
     "paths": {
       "@/*": ["src/*"]
     },
-    "types": [
-      "vitest/globals",
-      "vite/client",
-      "vite-plugin-pages/client",
-      "unplugin-icons/types/vue"
-    ]
+    "types": ["vitest/globals", "vite/client", "unplugin-icons/types/vue"]
   },
-  "include": ["src"]
+  "include": ["src", "types"]
 }

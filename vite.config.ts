@@ -1,14 +1,13 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import Vue from '@vitejs/plugin-vue'
+import VueRouter from 'vue-router/vite'
 import path from 'path'
-import Pages from 'vite-plugin-pages'
 import Components from 'unplugin-vue-components/vite'
 import AutoImport from 'unplugin-auto-import/vite'
 import Icons from 'unplugin-icons/vite'
 import IconsResolver from 'unplugin-icons/resolver'
 import Unocss from 'unocss/vite'
-import inspect from 'vite-plugin-inspect'
 
 // https://vitejs.dev/config/
 export default defineConfig(({}) => {
@@ -20,6 +19,12 @@ export default defineConfig(({}) => {
       },
     },
     plugins: [
+      // https://router.vuejs.org/guide/advanced/file-based-routing.html
+      VueRouter({
+        dts: 'types/typed-router.d.ts',
+        caseSensitive: true,
+      }),
+
       Vue(),
 
       // https://github.com/antfu/unplugin-icons
@@ -32,11 +37,6 @@ export default defineConfig(({}) => {
         types: [],
       }),
 
-      // https://github.com/hannoeru/vite-plugin-pages
-      Pages({
-        exclude: ['**/components/*.vue', '**/*.ts'],
-      }),
-
       // https://github.com/antfu/unplugin-auto-import
       AutoImport({
         dts: 'types/auto-imports.d.ts',
@@ -45,9 +45,6 @@ export default defineConfig(({}) => {
 
       // https://github.com/unocss/unocss
       Unocss(),
-
-      // https://github.com/antfu/vite-plugin-inspect
-      inspect(),
     ],
     test: {
       globals: true,

@@ -27,8 +27,6 @@
     "unplugin-icons": "^24.0.1",
     "unplugin-vue-components": "^32.1.0",
     "vite": "^8.4.3",
-    "vite-plugin-inspect": "^12.1.0",
-    "vite-plugin-pages": "^0.33.3",
     "vitest": "^5.1.2"
   }
 }
